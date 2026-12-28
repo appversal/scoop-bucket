@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appversal/appstorys-cli/releases/download/v1.0.0/appstorys-cli_1.0.0_windows_amd64.zip",
+            "url": "https://github.com/appversal/appstorys-cli/releases/download/v1.0.1/appstorys-cli_1.0.1_windows_amd64.zip",
             "bin": [
                 "appstorys-cli.exe"
             ],
-            "hash": "7dc3f6fe02731cb38016eb1e8f25ceb435a5e83ef8042ef383c67907c8dfa8c9"
+            "hash": "42e61d6faa60f7eee447b0976c1c501bdfd592cf509c966e5f8aaafac96b4fc6"
         }
     },
     "homepage": "https://github.com/appversal/appstorys-cli",
